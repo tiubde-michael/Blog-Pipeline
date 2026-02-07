@@ -1,0 +1,8 @@
+pyyaml
+python-slugify
+python-dotenv
+requests
+trafilatura
+readability-lxml
+beautifulsoup4
+paramiko
